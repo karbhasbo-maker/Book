@@ -1,0 +1,6 @@
+{
+  "name": "Phonics Explorer",
+  "description": "Interactive phonics learning board for early readers with bilingual support and audio pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
